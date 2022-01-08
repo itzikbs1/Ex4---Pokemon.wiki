@@ -14,9 +14,9 @@ Example of case 10:
 
 ## Case Results
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| First Header  | Second Header | | Moves |  
+| ------------- | ------------- | | ------------- |       |
+| Content Cell  | Content Cell  | |       |
+| Content Cell  | Content Cell  | |       |
 
 
