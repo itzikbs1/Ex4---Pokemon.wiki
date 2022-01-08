@@ -14,9 +14,9 @@ Example of case 10:
 
 ## Case Results
 
-| First Header  | Second Header | | Moves |  
-| ------------- | ------------- | | ------------- |       |
-| Content Cell  | Content Cell  | |       |
-| Content Cell  | Content Cell  | |       |
-
+| Case | Grade | Moves |
+| --------------- | --------------- | --------------- |
+| Row 1 Column 1 | Row 1 Column 2 | Row 1 Column 3 |
+| Row 2 Column 1 | Row 2 Column 2 | Row 2 Column 3 |
+| Row 3 Column 1 | Row 3 Column 2 | Row 3 Column 3 |
 
